@@ -235,15 +235,14 @@ The system displays:
 
 ## 👨‍💻 Author
 
-**Hari Prasanth S**
+**Izaz Ahmed Asif**
 
-🎓 B.Sc Computer Science  
-PSG College of Arts and Science  
+🎓 M. Sc Computer Science  
+University Of Missouri-Kansas City
 
-🎓 BS in Data Science and Applications  
-Indian Institute of Technology Madras (Online Degree)
 
-🔗 GitHub: https://github.com/HARIPRASANTH-2005
+
+🔗 GitHub: https://github.com/izazasif
 
 ---
 
