@@ -3,8 +3,8 @@
 #include <DHT.h>
 #include <ArduinoJson.h>
 
-const char* ssid = "vivo Y39 5G";
-const char* password = "surya24@";
+const char* ssid ="Group_3";
+const char* password ="izazasif";
 
 #define DHTPIN 26
 #define DHTTYPE DHT22
